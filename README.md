@@ -107,7 +107,7 @@ The settings are at the top of two files. After changing one, run `install.cmd` 
 | `ACTION_KEYS` | `hearing_bot.py` | T, N, R, F, E | The letter for each shortcut. |
 | `LANGUAGE` | `hearing_bot.py` | `"en"` | The language you dictate in. `None` detects it automatically. |
 | `NOTES_FILE` | `hearing_bot.py` | `None` (your Documents folder) | Where voice notes are saved. |
-| `SPEECH_MODEL` | `groq_api.py` | `whisper-large-v3-turbo` | The speech-to-text model. |
+| `SPEECH_MODEL` | `groq_api.py` | `whisper-large-v3` | The speech-to-text model. Keep it if you mix Hindi into English, because `whisper-large-v3-turbo` turns mixed speech into loose, shortened English. |
 | `CHAT_MODEL` | `groq_api.py` | `openai/gpt-oss-120b` | The model for Fix, Rewrite, Explain and `git aic`. |
 
 ## FAQ

@@ -7,8 +7,10 @@ import wave
 import requests
 
 API_BASE = "https://api.groq.com/openai/v1"
-SPEECH_MODEL = "whisper-large-v3-turbo"  # fast speech to text
-TRANSLATE_MODEL = "whisper-large-v3"     # the turbo model can't translate
+# whisper-large-v3-turbo is cheaper, but when you mix Hindi into English it rewrites your words
+# into loose, shortened English instead of writing down what you said.
+SPEECH_MODEL = "whisper-large-v3"
+TRANSLATE_MODEL = "whisper-large-v3"  # the turbo model can't translate
 CHAT_MODEL = "openai/gpt-oss-120b"
 
 _session = requests.Session()
